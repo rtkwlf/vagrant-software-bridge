@@ -1,0 +1,21 @@
+---
+# yaml-language-server: $schema=https://www.schemastore.org/catalog-info.json
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: vagrant-software-bridge
+  title: Vagrant Software Bridge Plugin
+  description: "Vagrant plugin that configures a software bridge within a guest."
+  annotations:
+    backstage.io/code-coverage: disabled
+    backstage.io/source-location: url:https://github.com/rtkwlf/vagrant-software-bridge/tree/master/
+    github.com/project-slug: "rtkwlf/vagrant-software-bridge"
+    jira/project-key: SSC
+    jira/label: vagrant-software-bridge
+  tags:
+    - ruby,vagrant
+spec:
+  lifecycle: production
+  type: library
+  owner: renegades
+  system: scanner-sensor-platform
